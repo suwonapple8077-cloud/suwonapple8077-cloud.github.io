@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://suwonapple8077-cloud.github.io/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://suwonapple8077-cloud.github.io/court-basketball.jpg</image:loc>
+      <image:title>호매실 애플바스켓볼 721㎡ 원목 마루 실내 농구 전용관</image:title>
+      <image:caption>수원 애플스포츠 호매실 농구 전용관</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://suwonapple8077-cloud.github.io/court-soccer.jpg</image:loc>
+      <image:title>천천동 사계절 실내 인조잔디 전용 구장</image:title>
+      <image:caption>수원 애플스포츠 · 수원주니어 천천동 축구장</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://suwonapple8077-cloud.github.io/gallery-basketball-court-top.jpg</image:loc>
+      <image:title>721㎡ 정식 규격 원목 마루 농구 전용관</image:title>
+      <image:caption>수원 애플스포츠 호매실 농구 전용관</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://suwonapple8077-cloud.github.io/gallery-soccer-night-front.jpg</image:loc>
+      <image:title>야간 조명 인조잔디 축구장</image:title>
+      <image:caption>수원주니어 천천동 축구장</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://suwonapple8077-cloud.github.io/class-basketball.jpg</image:loc>
+      <image:title>수원 애플스포츠 농구 교실</image:title>
+      <image:caption>드리블 연습 중인 농구 교실 학생들</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://suwonapple8077-cloud.github.io/class-soccer.jpg</image:loc>
+      <image:title>수원 애플스포츠 축구 교실</image:title>
+      <image:caption>천천동 인조잔디 구장 축구 수업</image:caption>
+    </image:image>
+  </url>
+</urlset>
