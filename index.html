@@ -105,22 +105,38 @@ h1,h2,h3,h4,p,ul,ol,dl,dd,figure{margin:0}
 .btn-ivory{background:var(--ivory);color:var(--forest-900)}
 .btn-ivory:hover{background:#fff}
 
-/* ---------- hero: green wall + court window ---------- */
+/* ---------- hero: green wall + dual court window (축구·농구 50:50) ---------- */
 .hero{position:relative;background:var(--forest-900);display:flex;flex-direction:column}
 .hero-brand{
-  position:absolute;top:0;left:0;right:0;z-index:3;
+  position:absolute;top:0;left:0;right:0;z-index:5;
   display:flex;align-items:center;gap:9px;
   padding:calc(18px + env(safe-area-inset-top)) 20px 18px;
   color:var(--ivory);font-family:var(--font-display);font-size:1.08rem;letter-spacing:.02em;
   pointer-events:none;
 }
 .hero-brand svg{width:22px;height:22px;color:var(--orange-soft);flex:none}
-.hero-photo{position:relative;height:clamp(232px,58vw,390px);overflow:hidden;background:var(--forest-900)}
-.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 44%}
-.hero-photo::after{
-  content:"";position:absolute;inset:0;
-  background:linear-gradient(180deg,rgba(11,31,25,.72) 0%,rgba(11,31,25,.14) 34%,rgba(16,42,34,0) 60%);
+.hero-photo{
+  position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px;
+  height:clamp(198px,54vw,300px);background:var(--forest-950);
 }
+.hero-photo::after{
+  content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
+  background:linear-gradient(180deg,rgba(11,31,25,.8) 0%,rgba(11,31,25,.3) 20%,rgba(16,42,34,0) 42%);
+}
+.hero-panel{position:relative;min-width:0;overflow:hidden;background:var(--forest-800)}
+.hero-panel img{width:100%;height:100%;object-fit:cover}
+.hero-panel-soccer img{object-position:50% 50%}
+.hero-panel-basketball img{object-position:50% 58%}
+.hero-tag{
+  position:absolute;left:8px;right:8px;bottom:8px;z-index:2;
+  display:flex;align-items:flex-start;gap:5px;
+  padding:6px 9px;border-radius:10px;
+  background:rgba(11,31,25,.84);border:1px solid rgba(250,248,244,.16);
+  -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+  color:var(--ivory);font-size:.74rem;font-weight:700;line-height:1.38;letter-spacing:-.005em;
+}
+.hero-tag-emoji{flex:none;font-size:.86rem;line-height:1.25}
+.hero-tag-txt{min-width:0;word-break:keep-all}
 .hero-wall{position:relative;background:var(--forest-900);padding:28px 20px 38px;overflow:hidden}
 .court-lines{position:absolute;right:-118px;bottom:-138px;width:310px;height:310px;color:var(--ivory);opacity:.075;pointer-events:none}
 .hero-content{position:relative;z-index:1;max-width:1120px;margin:0 auto;width:100%}
@@ -144,17 +160,29 @@ h1,h2,h3,h4,p,ul,ol,dl,dd,figure{margin:0}
 .hero-cta .btn{padding:0 10px;font-size:.96rem;gap:6px}
 @media (max-width:359px){.hero-cta .btn{font-size:.88rem;padding:0 8px}}
 
-@media (min-width:900px){
+@media (min-width:700px){
   .hero{flex-direction:row;min-height:min(720px,90vh)}
-  .hero-photo{order:2;flex:1 1 50%;height:auto}
-  .hero-photo img{position:absolute;inset:0}
-  .hero-photo::after{background:linear-gradient(90deg,rgba(16,42,34,.62) 0%,rgba(16,42,34,0) 30%)}
-  .hero-wall{order:1;flex:1 1 50%;display:flex;flex-direction:column;justify-content:center;padding:110px clamp(32px,5.5vw,88px) 64px}
+  .hero-photo{
+    order:2;flex:1 1 50%;height:auto;
+    grid-template-columns:minmax(0,1fr);grid-template-rows:repeat(2,minmax(0,1fr));gap:4px;
+  }
+  .hero-panel img{position:absolute;inset:0}
+  .hero-photo::after{display:none}
+  .hero-wall{order:1;flex:1 1 50%;display:flex;flex-direction:column;justify-content:center;padding:92px clamp(24px,4vw,88px) 48px}
+  .hero-brand{padding:26px clamp(24px,4vw,88px) 0}
+  .court-lines{width:420px;height:420px;right:-160px;bottom:-180px}
+  .hero-content{margin:0;max-width:620px}
+  .hero h1{font-size:clamp(1.95rem,3.4vw,3.1rem);margin-bottom:14px}
+  .hero-cta{max-width:540px}
+  .hero-cta .btn{padding:0 8px;font-size:.9rem;gap:5px}
+  .hero-tag{left:14px;right:auto;bottom:14px;max-width:calc(100% - 28px);align-items:center;gap:7px;padding:8px 13px;border-radius:999px;font-size:.86rem;line-height:1.35}
+  .hero-tag-emoji{font-size:.95rem}
+}
+@media (min-width:900px){
+  .hero-wall{padding:110px clamp(32px,5.5vw,88px) 64px}
   .hero-brand{padding:30px clamp(32px,5.5vw,88px) 0}
   .court-lines{width:500px;height:500px;right:-190px;bottom:-210px}
-  .hero-content{margin:0;max-width:620px}
-  .hero h1{font-size:clamp(2.6rem,4.2vw,4rem)}
-  .hero-cta{max-width:540px}
+  .hero h1{font-size:clamp(2.6rem,4.2vw,4rem);margin-bottom:16px}
   .hero-cta .btn{padding:0 16px;font-size:1rem;gap:8px}
 }
 
@@ -494,7 +522,14 @@ h1,h2,h3,h4,p,ul,ol,dl,dd,figure{margin:0}
 
 <header class="hero">
   <div class="hero-photo">
-    <img src="court-basketball.jpg" width="1119" height="960" alt="721㎡ 정식 규격 원목 마루 실내 농구 전용관인 호매실 애플바스켓볼 코트">
+    <figure class="hero-panel hero-panel-soccer">
+      <img src="gallery-soccer-night-front.jpg" width="1400" height="630" fetchpriority="high" alt="야간 조명이 켜진 실내 인조잔디 축구장 전경 (수원주니어 F.C)">
+      <figcaption class="hero-tag"><span class="hero-tag-emoji" aria-hidden="true">⚽</span><span class="hero-tag-txt"><span class="nowrap">실내·전용 인조잔디</span> <span class="nowrap">축구장</span></span></figcaption>
+    </figure>
+    <figure class="hero-panel hero-panel-basketball">
+      <img src="gallery-basketball-court-front.jpg" width="1400" height="1050" fetchpriority="high" alt="721㎡ 정식 규격 원목 마루 실내 농구 전용관인 호매실 애플바스켓볼 코트">
+      <figcaption class="hero-tag"><span class="hero-tag-emoji" aria-hidden="true">🏀</span><span class="hero-tag-txt"><span class="nowrap">721㎡ 정식 규격</span> <span class="nowrap">원목마루 농구장</span></span></figcaption>
+    </figure>
   </div>
   <div class="hero-brand">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
