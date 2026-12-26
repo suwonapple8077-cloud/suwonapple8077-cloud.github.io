@@ -308,9 +308,10 @@ h1,h2,h3,h4,p,ul,ol,dl,dd,figure{margin:0}
   .gal-cap{font-size:.9rem;padding:7px 14px}
 }
 
-/* ---------- coaches & safety ---------- */
+/* ---------- coaches ---------- */
 .coach-grid{display:grid;grid-template-columns:1fr;gap:18px;align-items:start}
-.coach-card,.safety-card{
+.coach-grid-single{max-width:760px;margin:0 auto}
+.coach-card{
   min-width:0;background:var(--white);border:1px solid rgba(20,83,45,.10);
   border-radius:var(--radius);padding:26px 22px;
   box-shadow:var(--shadow);
@@ -328,25 +329,8 @@ h1,h2,h3,h4,p,ul,ol,dl,dd,figure{margin:0}
 .cred-list svg{flex:none;width:20px;height:20px;margin-top:2px;color:var(--orange)}
 .coach-foot{margin-top:16px;font-size:.92rem;line-height:1.68;color:var(--muted)}
 
-.safety-title{font-family:var(--font-display);font-weight:400;font-size:1.38rem;line-height:1.35;color:var(--emerald-900);margin-bottom:8px}
-.safety-desc{margin-bottom:16px;font-size:.95rem;line-height:1.68;color:var(--muted)}
-.cert-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.cert-btn{display:flex;flex-direction:column;gap:8px;text-align:left;border-radius:12px}
-.cert-paper{
-  display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px;
-  box-shadow:var(--shadow-sm);
-  transition:transform .18s ease,box-shadow .18s ease;
-}
-.cert-paper img{width:100%;height:172px;object-fit:contain}
-.cert-btn:hover .cert-paper{transform:translateY(-2px);box-shadow:var(--shadow)}
-.cert-cap{display:flex;flex-direction:column;gap:2px;font-size:.86rem;font-weight:600;line-height:1.4;color:var(--ink)}
-.cert-cap .zoom{color:var(--orange-ink);font-weight:700;white-space:nowrap}
-.cert-note{margin-top:10px;font-size:.8rem;line-height:1.55;color:var(--muted)}
-
 @media (min-width:860px){
-  .coach-grid{grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr)}
-  .coach-card,.safety-card{padding:30px 28px}
-  .cert-paper img{height:210px}
+  .coach-card{padding:30px 28px}
 }
 
 /* ---------- fees & winter special ---------- */
@@ -849,8 +833,8 @@ h1,h2,h3,h4,p,ul,ol,dl,dd,figure{margin:0}
       <figcaption class="hero-tag"><span class="hero-tag-emoji" aria-hidden="true">⚽</span><span class="hero-tag-txt"><span class="nowrap">실내·전용 인조잔디</span> <span class="nowrap">축구장</span></span></figcaption>
     </figure>
     <figure class="hero-panel hero-panel-basketball">
-      <img src="gallery-basketball-court-front.jpg" width="1600" height="1200" fetchpriority="high" alt="721㎡ 정식 규격 원목 마루 실내 농구 전용관인 애플바스켓볼 코트">
-      <figcaption class="hero-tag"><span class="hero-tag-emoji" aria-hidden="true">🏀</span><span class="hero-tag-txt"><span class="nowrap">721㎡ 정식 규격</span> <span class="nowrap">원목마루 농구장</span></span></figcaption>
+      <img src="gallery-basketball-court-front.jpg" width="1600" height="1200" fetchpriority="high" alt="정식 규격 원목 마루 실내 농구 전용관인 애플바스켓볼 코트">
+      <figcaption class="hero-tag"><span class="hero-tag-emoji" aria-hidden="true">🏀</span><span class="hero-tag-txt"><span class="nowrap">정식 규격</span> <span class="nowrap">원목마루 농구장</span></span></figcaption>
     </figure>
   </div>
   <div class="hero-brand">
@@ -901,12 +885,12 @@ h1,h2,h3,h4,p,ul,ol,dl,dd,figure{margin:0}
       <div class="branch-grid">
         <article class="branch-card" data-sport="basketball">
           <div class="branch-photo">
-            <img src="court-basketball.jpg" width="1600" height="1373" loading="lazy" alt="애플바스켓볼 721㎡ 원목 마루 실내 농구 전용관">
+            <img src="court-basketball.jpg" width="1600" height="1373" loading="lazy" alt="애플바스켓볼 정식 규격 원목 마루 실내 농구 전용관">
             <span class="branch-tag">농구</span>
           </div>
           <div class="branch-body">
             <h3 class="branch-name">애플바스켓볼</h3>
-            <p class="branch-feature">농구 전용관 · 721㎡ 정식 규격 원목 마루</p>
+            <p class="branch-feature">농구 전용관 · 정식 규격 원목 마루</p>
             <p class="branch-addr">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
               <span>수원시 권선구 서수원로594번길 160 1층 (입북동 796-16)</span>
@@ -941,7 +925,7 @@ h1,h2,h3,h4,p,ul,ol,dl,dd,figure{margin:0}
     <div class="wrap">
       <div class="sec-head">
         <h2 class="sec-title" id="gallery-title">구장 · 수업 갤러리</h2>
-        <p class="sec-desc">야간 조명 인조잔디 축구장과 721㎡ 정식 규격 원목 마루 농구 전용관, 그리고 수업 현장을 담았습니다.</p>
+        <p class="sec-desc">야간 조명 인조잔디 축구장과 정식 규격 원목 마루 농구 전용관, 그리고 수업 현장을 담았습니다.</p>
       </div>
 
       <div class="seg" role="group" aria-label="갤러리 종목 선택">
@@ -957,10 +941,10 @@ h1,h2,h3,h4,p,ul,ol,dl,dd,figure{margin:0}
           <span class="gal-cap"><span>야간 조명 인조잔디 축구장</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4M11 8.5v5M8.5 11h5"/></svg></span>
         </button>
 
-        <button type="button" class="gal-item" data-gallery data-gal-sport="basketball" data-title="721㎡ 정식 규격 원목 마루 농구 전용관 상단 전경">
-          <img src="gallery-basketball-court-top.jpg" width="1600" height="1373" loading="lazy" alt="위에서 내려다본 721㎡ 정식 규격 원목 마루 실내 농구 전용관">
+        <button type="button" class="gal-item" data-gallery data-gal-sport="basketball" data-title="정식 규격 원목 마루 농구 전용관 상단 전경">
+          <img src="gallery-basketball-court-top.jpg" width="1600" height="1373" loading="lazy" alt="위에서 내려다본 정식 규격 원목 마루 실내 농구 전용관">
           <span class="gal-tag is-basketball">농구</span>
-          <span class="gal-cap"><span>721㎡ 원목 마루 농구 전용관</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4M11 8.5v5M8.5 11h5"/></svg></span>
+          <span class="gal-cap"><span>정식 규격 원목 마루 농구 전용관</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4M11 8.5v5M8.5 11h5"/></svg></span>
         </button>
 
         <button type="button" class="gal-item" data-gallery data-gal-sport="soccer" data-title="수원주니어 F.C 야간 조명 인조잔디 축구장 코너 전경">
@@ -997,23 +981,19 @@ h1,h2,h3,h4,p,ul,ol,dl,dd,figure{margin:0}
     </div>
   </section>
 
-  <!-- 3. 지도자 자격과 안전 -->
+  <!-- 3. 지도자 자격 -->
   <section class="section section-sage" id="coaches" aria-labelledby="coaches-title">
     <div class="wrap">
       <div class="sec-head">
-        <h2 class="sec-title" id="coaches-title">체육 전공 전문 지도자와 안전한 시설</h2>
-        <p class="sec-desc">중등학교 정교사(체육) 자격을 갖춘 대표가 직접 지도합니다. 아이들이 안심하고 뛸 수 있도록 책임 보험에도 가입되어 있습니다.</p>
+        <h2 class="sec-title" id="coaches-title">체육 전공 전문 지도자</h2>
+        <p class="sec-desc">대한축구협회 및 전문 지도자 자격을 보유한 대표가 직접 지도합니다.</p>
       </div>
 
-      <div class="coach-grid">
+      <div class="coach-grid coach-grid-single">
         <div class="coach-card">
           <p class="coach-role">대표 · 체육 전공 전문 지도자</p>
           <h3 class="coach-name">최광수 <small>유소년 축구·농구 지도</small></h3>
           <ul class="cred-list">
-            <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.4 1.8 3 .2.9 2.9 2.4 1.8-1 2.8 1 2.8-2.4 1.8-.9 2.9-3 .2L12 21l-2.4-1.8-3-.2-.9-2.9-2.4-1.8 1-2.8-1-2.8 2.4-1.8.9-2.9 3-.2Z"/><path d="m8.5 12 2.4 2.4 4.6-4.8"/></svg>
-              <span>중등학교 정교사 2급 (체육)</span>
-            </li>
             <li>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.4 1.8 3 .2.9 2.9 2.4 1.8-1 2.8 1 2.8-2.4 1.8-.9 2.9-3 .2L12 21l-2.4-1.8-3-.2-.9-2.9-2.4-1.8 1-2.8-1-2.8 2.4-1.8.9-2.9 3-.2Z"/><path d="m8.5 12 2.4 2.4 4.6-4.8"/></svg>
               <span>유소년농구지도자 2급</span>
@@ -1028,22 +1008,6 @@ h1,h2,h3,h4,p,ul,ol,dl,dd,figure{margin:0}
             </li>
           </ul>
           <p class="coach-foot">아이마다 다른 성장 속도를 다정하게 기다리며, 기본기부터 실전까지 직접 지도합니다.</p>
-        </div>
-
-        <div class="safety-card">
-          <h3 class="safety-title">스포츠안전재단 체육시설업자배상책임공제 가입</h3>
-          <p class="safety-desc">애플바스켓볼 721㎡ 체육시설 기준으로 가입되어 있습니다. <span class="nowrap">(가입 기간 2026. 5. 9 ~ 2027. 5. 9)</span></p>
-          <div class="cert-row">
-            <button type="button" class="cert-btn" data-cert data-img="cert-teacher.jpg" data-title="교원자격증 · 대표 최광수 (주민등록번호 가림)">
-              <span class="cert-paper"><img src="cert-teacher.jpg" width="800" height="1100" loading="lazy" alt="교원자격증 (중등학교 정교사 2급 체육, 주민등록번호 가림)"></span>
-              <span class="cert-cap"><span>교원자격증</span><span class="zoom">크게 보기</span></span>
-            </button>
-            <button type="button" class="cert-btn" data-cert data-img="cert-insurance.jpg" data-title="스포츠안전재단 체육시설업자배상책임공제 가입증명서">
-              <span class="cert-paper"><img src="cert-insurance.jpg" width="800" height="1104" loading="lazy" alt="스포츠안전재단 체육시설업자배상책임공제 가입증명서"></span>
-              <span class="cert-cap"><span>스포츠안전공제 가입증명서</span><span class="zoom">크게 보기</span></span>
-            </button>
-          </div>
-          <p class="cert-note">교원자격증의 주민등록번호는 가려서 올렸습니다. 문서를 누르면 크게 볼 수 있습니다.</p>
         </div>
       </div>
     </div>
@@ -1452,7 +1416,7 @@ h1,h2,h3,h4,p,ul,ol,dl,dd,figure{margin:0}
     });
   });
 
-  // 자격증·보험 문서와 갤러리 사진 크게 보기
+  // 갤러리 사진 크게 보기
   var lightbox = document.getElementById('lightbox');
   var lightboxImg = document.getElementById('lightbox-img');
   var lightboxTitle = document.getElementById('lightbox-title');
@@ -1477,7 +1441,7 @@ h1,h2,h3,h4,p,ul,ol,dl,dd,figure{margin:0}
     if (lastFocus && typeof lastFocus.focus === 'function') lastFocus.focus();
   }
 
-  document.querySelectorAll('[data-cert],[data-gallery]').forEach(function (btn) {
+  document.querySelectorAll('[data-gallery]').forEach(function (btn) {
     btn.addEventListener('click', function () { openLightbox(btn); });
   });
   closeBtn.addEventListener('click', closeLightbox);
